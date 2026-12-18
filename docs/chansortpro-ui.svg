@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">ChanSort Pro arayüz önizlemesi</title>
+  <desc id="desc">Örnek kanallar, sıralama araçları, favori sekmeleri ve Türksat güncelleme düğmeleri gösteren temsili masaüstü uygulama arayüzü.</desc>
+  <defs>
+    <linearGradient id="titlebar" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f2f4f7"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#1b2635" flood-opacity=".15"/>
+    </filter>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #202a36; }
+      .small { font-size: 13px; }
+      .tiny { font-size: 11px; }
+      .muted { fill: #647386; }
+      .button { fill: #fff; stroke: #cbd3dd; }
+      .gridline { stroke: #dce2e9; }
+    </style>
+  </defs>
+  <rect width="1440" height="900" fill="#e9edf2"/>
+  <g filter="url(#shadow)">
+    <rect x="34" y="24" width="1372" height="852" rx="8" fill="#fff" stroke="#bac4d0"/>
+    <path d="M42 24h1356a8 8 0 0 1 8 8v42H34V32a8 8 0 0 1 8-8z" fill="url(#titlebar)"/>
+    <rect x="34" y="74" width="1372" height="1" fill="#d9dfe7"/>
+    <rect x="34" y="75" width="1372" height="38" fill="#fbfcfd"/>
+    <rect x="34" y="112" width="1372" height="1" fill="#d9dfe7"/>
+    <rect x="35" y="113" width="1370" height="49" fill="#f3f6f9"/>
+    <rect x="35" y="162" width="1370" height="36" fill="#f8f9fb"/>
+    <rect x="35" y="198" width="1370" height="37" fill="#f2f5f8"/>
+    <rect x="35" y="235" width="1370" height="34" fill="#f5f7fa"/>
+    <rect x="35" y="269" width="1370" height="570" fill="#fff"/>
+    <rect x="35" y="839" width="1370" height="36" rx="8" fill="#f4f6f9"/>
+  </g>
+
+  <rect x="52" y="38" width="20" height="20" rx="4" fill="#1674c9"/>
+  <path d="M57 48h10M62 43v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="82" y="53" font-size="15" font-weight="600">ChanSort Pro (.NET 8) - TV Kanal Listesi Editörü</text>
+  <text x="1335" y="52" font-size="15" class="muted">—　□　×</text>
+
+  <text x="54" y="100" class="small">Dosya</text>
+  <text x="108" y="100" class="small">Düzenle</text>
+  <text x="181" y="100" class="small">Araçlar</text>
+
+  <g class="small">
+    <rect x="49" y="121" width="76" height="31" rx="4" class="button"/>
+    <text x="66" y="141">Aç</text>
+    <rect x="132" y="121" width="91" height="31" rx="4" class="button"/>
+    <text x="144" y="141">Yenile</text>
+    <rect x="230" y="121" width="98" height="31" rx="4" class="button"/>
+    <text x="242" y="141">Kaydet</text>
+    <rect x="335" y="121" width="137" height="31" rx="4" class="button"/>
+    <text x="347" y="141">Farklı Kaydet</text>
+    <rect x="493" y="121" width="228" height="31" rx="4" fill="#0666c2"/>
+    <text x="507" y="141" fill="#fff" font-weight="600">Türksat 4A/3A Güncelle</text>
+    <rect x="729" y="121" width="236" height="31" rx="4" fill="#218653"/>
+    <text x="742" y="141" fill="#fff" font-weight="600">Oto. Tümünü Ekle/Güncelle</text>
+    <rect x="973" y="121" width="151" height="31" rx="4" class="button"/>
+    <text x="987" y="141">İnce Ayar Paneli</text>
+  </g>
+
+  <text x="53" y="185" class="small" font-weight="600">Ekleme modu:</text>
+  <circle cx="171" cy="180" r="7" fill="#fff" stroke="#8895a4"/>
+  <text x="184" y="185" class="small">önce</text>
+  <circle cx="244" cy="180" r="7" fill="#fff" stroke="#1674c9" stroke-width="2"/>
+  <circle cx="244" cy="180" r="3" fill="#1674c9"/>
+  <text x="257" y="185" class="small">sonra</text>
+  <circle cx="320" cy="180" r="7" fill="#fff" stroke="#8895a4"/>
+  <text x="333" y="185" class="small">değiştir</text>
+  <text x="460" y="185" class="small muted">Konum belirle:</text>
+  <rect x="562" y="168" width="74" height="24" rx="3" fill="#fff" stroke="#cbd3dd"/>
+  <text x="577" y="185" class="small">1</text>
+  <rect x="652" y="173" width="14" height="14" rx="2" fill="#fff" stroke="#cbd3dd"/>
+  <path d="m656 182 3-4 3 4" fill="none" stroke="#647386"/>
+  <text x="685" y="185" class="small">Taşırken / silerken boşluğu kapat</text>
+
+  <g class="small">
+    <rect x="51" y="205" width="37" height="25" rx="4" fill="#fff" stroke="#c6d0dc"/>
+    <text x="63" y="222" font-weight="700" fill="#267447">↑</text>
+    <rect x="92" y="205" width="37" height="25" rx="4" fill="#fff" stroke="#c6d0dc"/>
+    <text x="104" y="222" font-weight="700" fill="#267447">↓</text>
+    <rect x="133" y="205" width="37" height="25" rx="4" fill="#fff" stroke="#c6d0dc"/>
+    <text x="145" y="222" font-weight="700" fill="#c13d4a">×</text>
+    <rect x="174" y="205" width="53" height="25" rx="4" fill="#fff" stroke="#c6d0dc"/>
+    <text x="182" y="222">1..N</text>
+    <text x="245" y="222" class="muted">Filtre:</text>
+    <rect x="292" y="203" width="250" height="28" rx="4" fill="#fff" stroke="#c6d0dc"/>
+    <text x="303" y="222" class="muted">Kanal adı veya numara ara…</text>
+  </g>
+
+  <rect x="50" y="240" width="204" height="28" rx="5" fill="#fff" stroke="#cbd3dd"/>
+  <text x="64" y="259" class="small" font-weight="600">Türksat Uydu Listesi (örnek)</text>
+  <rect x="263" y="240" width="54" height="28" rx="5" fill="#eaf2fb" stroke="#cbd3dd"/>
+  <text x="279" y="259" class="small">Uydu</text>
+  <rect x="342" y="240" width="44" height="28" rx="5" fill="#fff" stroke="#cbd3dd"/>
+  <text x="354" y="259" class="small" font-weight="600">Pr#</text>
+  <text x="397" y="259" class="small muted">Fav A　Fav B　Fav C　Fav D　Fav E　Fav F　Fav G　Fav H</text>
+
+  <rect x="50" y="269" width="1340" height="34" fill="#eaf0f6"/>
+  <g class="tiny" font-weight="600">
+    <text x="61" y="291">Yeni No</text>
+    <text x="127" y="291">Kanal adı</text>
+    <text x="353" y="291">Favoriler</text>
+    <text x="443" y="291">Kilit</text>
+    <text x="493" y="291">Atla</text>
+    <text x="542" y="291">Gizle</text>
+    <text x="600" y="291">Servis</text>
+    <text x="688" y="291">Frekans</text>
+    <text x="770" y="291">Pol.</text>
+    <text x="825" y="291">Uydu</text>
+    <text x="958" y="291">V-PID</text>
+    <text x="1023" y="291">A-PID</text>
+    <text x="1092" y="291">Sembol oranı</text>
+    <text x="1208" y="291">FEC</text>
+  </g>
+  <path d="M50 303h1340M50 357h1340M50 411h1340M50 465h1340M50 519h1340M50 573h1340M50 627h1340M50 681h1340M50 735h1340M50 789h1340M50 843h1340" class="gridline"/>
+  <path d="M112 269v574M340 269v574M430 269v574M480 269v574M530 269v574M585 269v574M675 269v574M757 269v574M810 269v574M945 269v574M1010 269v574M1077 269v574M1197 269v574" class="gridline"/>
+  <rect x="51" y="304" width="1338" height="53" fill="#edf6ff"/>
+
+  <g class="small">
+    <text x="66" y="336">1</text><text x="127" y="336" font-weight="600">Örnek TV 1</text><text x="600" y="336">TV</text><text x="688" y="336">11.000</text><text x="779" y="336">H</text><text x="825" y="336">Türksat 4A</text><text x="958" y="336">101</text><text x="1023" y="336">102</text><text x="1092" y="336">27.500</text><text x="1208" y="336">3/4</text>
+    <text x="66" y="390">2</text><text x="127" y="390">Örnek Haber</text><text x="600" y="390">TV</text><text x="688" y="390">11.020</text><text x="779" y="390">V</text><text x="825" y="390">Türksat 4A</text><text x="958" y="390">201</text><text x="1023" y="390">202</text><text x="1092" y="390">27.500</text><text x="1208" y="390">5/6</text>
+    <text x="66" y="444">3</text><text x="127" y="444">Örnek Spor</text><text x="600" y="444">TV</text><text x="688" y="444">11.040</text><text x="779" y="444">H</text><text x="825" y="444">Türksat 3A</text><text x="958" y="444">301</text><text x="1023" y="444">302</text><text x="1092" y="444">30.000</text><text x="1208" y="444">3/4</text>
+    <text x="66" y="498">4</text><text x="127" y="498">Örnek Radyo</text><text x="600" y="498">Radyo</text><text x="688" y="498">11.060</text><text x="779" y="498">V</text><text x="825" y="498">Türksat 3A</text><text x="958" y="498">—</text><text x="1023" y="498">402</text><text x="1092" y="498">27.500</text><text x="1208" y="498">5/6</text>
+    <text x="66" y="552">5</text><text x="127" y="552">Örnek Belgesel</text><text x="600" y="552">TV</text><text x="688" y="552">11.080</text><text x="779" y="552">H</text><text x="825" y="552">Türksat 4A</text><text x="958" y="552">501</text><text x="1023" y="552">502</text><text x="1092" y="552">27.500</text><text x="1208" y="552">3/4</text>
+    <text x="66" y="606">6</text><text x="127" y="606">Örnek Çocuk</text><text x="600" y="606">TV</text><text x="688" y="606">11.100</text><text x="779" y="606">V</text><text x="825" y="606">Türksat 4A</text><text x="958" y="606">601</text><text x="1023" y="606">602</text><text x="1092" y="606">27.500</text><text x="1208" y="606">5/6</text>
+    <text x="66" y="660">7</text><text x="127" y="660">Örnek Müzik</text><text x="600" y="660">TV</text><text x="688" y="660">11.120</text><text x="779" y="660">H</text><text x="825" y="660">Türksat 5B</text><text x="958" y="660">701</text><text x="1023" y="660">702</text><text x="1092" y="660">30.000</text><text x="1208" y="660">3/4</text>
+    <text x="66" y="714">8</text><text x="127" y="714">Örnek Yaşam</text><text x="600" y="714">TV</text><text x="688" y="714">11.140</text><text x="779" y="714">V</text><text x="825" y="714">Türksat 6A</text><text x="958" y="714">801</text><text x="1023" y="714">802</text><text x="1092" y="714">27.500</text><text x="1208" y="714">5/6</text>
+    <text x="66" y="768">9</text><text x="127" y="768">Örnek Yerel</text><text x="600" y="768">TV</text><text x="688" y="768">11.160</text><text x="779" y="768">H</text><text x="825" y="768">Türksat 4A</text><text x="958" y="768">901</text><text x="1023" y="768">902</text><text x="1092" y="768">27.500</text><text x="1208" y="768">3/4</text>
+  </g>
+  <g fill="#e8f4eb" stroke="#b9ddc0">
+    <rect x="353" y="319" width="24" height="22" rx="4"/><rect x="353" y="373" width="24" height="22" rx="4"/>
+    <rect x="353" y="427" width="24" height="22" rx="4"/><rect x="353" y="535" width="24" height="22" rx="4"/>
+  </g>
+  <g class="tiny" font-weight="700" fill="#267447">
+    <text x="361" y="334">A</text><text x="361" y="388">A</text><text x="361" y="442">B</text><text x="361" y="550">C</text>
+  </g>
+
+  <text x="52" y="862" class="tiny muted">Yeni boş liste hazır. Yüklü TV eklentisi: 27.</text>
+  <rect x="1140" y="846" width="240" height="22" rx="11" fill="#fff1d8"/>
+  <text x="1160" y="861" class="tiny" fill="#80580b">Temsili görünüm • örnek veriler</text>
+</svg>
